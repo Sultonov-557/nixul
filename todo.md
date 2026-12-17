@@ -107,7 +107,7 @@
 
 ### maybe
 
-- [ ] feat: if somehow litellm runs out of credit, https://github.com/cheahjs/free-llm-api-resources
+- [ ] feat: if somehow litellm runs out of credit, https://github.com/mnfst/awesome-free-llm-apis
 
 - [ ] feat: try jj (git alternative)
 - [ ] feat: try out mineflake
